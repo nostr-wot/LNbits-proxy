@@ -6,6 +6,10 @@ workflow reads the section whose heading is that exact version and refuses a tag
 with no such section, so the name matters. Entries from before this convention keep
 their descriptive headings.
 
+## 1.0.10 — 2026-12-11
+
+- Update the IP address parser and Nostr libraries used by wallet request validation and signed authentication.
+
 ## 1.0.9 — 2026-11-11
 
 - Allow the owner of a signup handle to receive through a connected external wallet’s public Lightning Address.

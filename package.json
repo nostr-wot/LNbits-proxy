@@ -1,6 +1,6 @@
 {
   "name": "zaps-provision-proxy",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "type": "module",
   "scripts": {
     "start": "node server.js",
@@ -10,8 +10,8 @@
     "check": "node --check terminal-nfc.mjs && node --check server.js && node --check scripts/reserve-lightning-aliases.mjs && node --check auth-v2.mjs && node --check nwc-connections.mjs && node --check monitor/monitor.mjs && node --check monitor/liquidity.mjs && node --check monitor/alert-policy.mjs && node --check scripts/check-release.mjs && node --check scripts/backup-provision-db.mjs && bash -n scripts/auto-deploy.sh && bash -n scripts/prune-backups.sh && bash -n deploy.sh"
   },
   "dependencies": {
-    "ipaddr.js": "2.2.0",
-    "nostr-tools": "^2.10.4"
+    "ipaddr.js": "2.5.0",
+    "nostr-tools": "2.26.1"
   },
   "engines": {
     "node": ">=24"
